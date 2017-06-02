@@ -1,0 +1,1 @@
+Just an average setup from a tutorial on linuxacademy
